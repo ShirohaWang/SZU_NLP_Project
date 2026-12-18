@@ -1,0 +1,25 @@
+# Python / 环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 模型与数据缓存（体积大，需从 HuggingFace 重新下载）
+.cache/
+models_cache/
+outputs/
+data/
+reports/
+
+# 课程材料与临时产物
+demand/
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.log
